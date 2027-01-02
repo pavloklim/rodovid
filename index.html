@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#dce9d8">
+<title>Родовід</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="lock">
+  <form id="lf" autocomplete="on">
+    <h1>Родовід</h1>
+    <p>Це родинний сайт. Щоб зайти, введи пароль.</p>
+    <input type="text" name="username" value="rodyna" autocomplete="username" hidden>
+    <label for="pw">Пароль</label>
+    <div class="pwrow"><input id="pw" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button type="button" id="eye" aria-pressed="false">Показати</button></div>
+    <label class="chk"><input type="checkbox" id="rem" checked> Запам’ятати на цьому пристрої</label>
+    <button id="go" class="main">Увійти</button>
+    <p id="msg" role="status"></p>
+    <noscript>Щоб сайт працював, увімкни JavaScript у браузері.</noscript>
+  </form>
+</main>
+<div id="app" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
